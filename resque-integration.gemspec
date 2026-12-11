@@ -36,7 +36,7 @@ Gem::Specification.new do |gem|
   gem.add_runtime_dependency 'rake'
 
   gem.add_development_dependency 'bundler'
-  gem.add_development_dependency 'rspec', '~> 2.14'
+  gem.add_development_dependency 'rspec', '~> 2.99.0'
   gem.add_development_dependency 'simplecov'
   gem.add_development_dependency 'appraisal', '>= 1.0.2'
   gem.add_development_dependency 'combustion', '>= 0.5.5'
